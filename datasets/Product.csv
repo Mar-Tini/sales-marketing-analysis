@@ -1,0 +1,21 @@
+Product_ID;Product_Name;Category;Price;Brand
+101;T-shirt;Clothing;25;Brand A
+102;Jeans;Clothing;75;Brand B
+103;Sneakers;Footwear;30;Brand C
+104;Jacket;Outerwear;120;Brand D
+105;Hat;Accessories;22.5;Brand E
+106;Hoodie;Outerwear;60;Brand F
+107;Sandals;Footwear;20;Brand G
+108;Backpack;Accessories;40;Brand H
+109;Sunglasses;Accessories;35;Brand I
+110;Scarf;Clothing;30;Brand J
+111;Watch;Accessories;80;Brand K
+112;Belt;Accessories;28;Brand L
+113;Shorts;Clothing;35;Brand M
+114;Dress;Clothing;85;Brand N
+115;Boots;Footwear;90;Brand O
+116;Blazer;Outerwear;110;Brand P
+117;Gloves;Accessories;25;Brand Q
+118;Tank Top;Clothing;20;Brand R
+119;Loafers;Footwear;55;Brand S
+120;Beanie;Accessories;18;Brand T

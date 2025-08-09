@@ -1,0 +1,21 @@
+Customer_ID;Name;Age;Gender;Location;Join_Date;Total_Spent
+2001;Alice;28;Female;New York;10/05/2022;500
+2002;Bob;35;Male;Los Angeles;15/06/2022;750
+2003;Charlie;22;Male;Chicago;20/07/2022;300
+2004;Diana;30;Female;Houston;25/08/2022;600
+2005;Eva;27;Female;Phoenix;30/09/2022;450
+2006;Frank;29;Male;San Diego;05/10/2022;520
+2007;Grace;32;Female;Miami;12/11/2022;800
+2008;Henry;24;Male;Dallas;22/11/2022;270
+2009;Irene;31;Female;San Francisco;01/12/2022;650
+2010;Jack;26;Male;Denver;15/12/2022;480
+2011;Karen;33;Female;Seattle;05/01/2023;700
+2012;Liam;21;Male;Boston;07/01/2023;320
+2013;Mia;26;Female;Austin;08/01/2023;560
+2014;Noah;29;Male;Atlanta;10/01/2023;400
+2015;Olivia;30;Female;Detroit;12/01/2023;670
+2016;Paul;34;Male;Baltimore;13/01/2023;500
+2017;Quinn;25;Female;Las Vegas;14/01/2023;450
+2018;Ryan;28;Male;San Jose;15/01/2023;610
+2019;Sophia;22;Female;Columbus;16/01/2023;310
+2020;Thomas;31;Male;Indianapolis;17/01/2023;730
